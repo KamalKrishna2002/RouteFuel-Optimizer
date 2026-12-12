@@ -1,0 +1,6 @@
+{
+  "name": "RouteFuel Optimizer",
+  "description": "US fuel-route optimization API powered by Django with interactive route mapping, optimal refueling stops within a 500-mile range, and 10 MPG cost analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
